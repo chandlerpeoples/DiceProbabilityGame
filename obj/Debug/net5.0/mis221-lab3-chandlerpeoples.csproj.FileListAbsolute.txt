@@ -1,0 +1,16 @@
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.csproj.AssemblyReference.cache
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.AssemblyInfoInputs.cache
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.AssemblyInfo.cs
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.csproj.CoreCompileInputs.cache
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.exe
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.deps.json
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.runtimeconfig.json
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.runtimeconfig.dev.json
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.dll
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\mis221-lab3-chandlerpeoples.pdb
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.dll
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\ref\mis221-lab3-chandlerpeoples.dll
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.pdb
+C:\Users\chand\mis221-lab3-chandlerpeoples\obj\Debug\net5.0\mis221-lab3-chandlerpeoples.genruntimeconfig.cache
+C:\Users\chand\mis221-lab3-chandlerpeoples\bin\Debug\net5.0\ref\mis221-lab3-chandlerpeoples.dll
